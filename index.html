@@ -1,500 +1,120 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Manula Fernando - CV</title>
-    <link rel="stylesheet" href="styles.css">
-</head>
-<body>
-    <div id="particles-js"></div>
-    <div class="container">
-        <!-- Header Section -->
-        <header class="header">
-            <div class="header-content">
-                <div class="header-flex">
-                    <!-- Profile Picture -->
-                    <div class="profile-picture">
-                        <img src="profile.jpg" alt="Manula Fernando" class="profile-img">
-                    </div>
-
-                    <!-- Header Content -->
-                    <div class="header-text">
-                        <h1 class="main-title">MANULA FERNANDO</h1>
-                        <div class="title-underline"></div>
-                        <p class="subtitle">AI Intern @ LOLC Technologies | BSc Data Science Student (Coventry University & NIBM) | AI, Machine Learning, LLMs & Big Data Enthusiast</p>
-                        <div class="logos">
-                            <img src="img/lolc-logo.png" alt="LOLC Technologies Logo" class="logo-img">
-                            <img src="img/nibm-logo.png" alt="NIBM Logo" class="logo-img">
-                            <img src="img/coventry-logo.png" alt="Coventry University Logo" class="logo-img">
-                        </div>
-                        <button class="contact-btn" onclick="handleContactClick()">
-                            <svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
-                                <polyline points="22,6 12,13 2,6"></polyline>
-                            </svg>
-                            Contact Me
-                        </button>
-			<button class="contact-btn" onclick="window.open('Manula-Fernando-CV.pdf')">
-    				<svg class="contact-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" >
-        			<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-        			<polyline points="7 10 12 15 17 10"></polyline>
-        			<line x1="12" y1="15" x2="12" y2="3"></line>
-   			    </svg>
-    			    Download CV
-			</button>
-                    </div>
-                </div>
-
-                <!-- Contact Info Grid -->
-                <div class="contact-grid">
-                    <div class="contact-card">
-                        <div class="contact-label">ADDRESS</div>
-                        <div class="contact-value">No.99/A Sri Chandrasekara road, Horethuduwa, Moratuwa, 10400, Sri Lanka</div>
-                    </div>
-                    <div class="contact-card">
-                        <div class="contact-label">PHONE</div>
-                        <div class="contact-value">+94 71 545 8497</div>
-                    </div>
-                    <div class="contact-card">
-                        <div class="contact-label">EMAIL</div>
-                        <div class="contact-value">wwmsfernando@gmail.com</div>
-                    </div>
-                    <div class="contact-card">
-                        <div class="contact-label">LINKS</div>
-                        <div class="contact-links">
-                            <a href="https://www.linkedin.com/in/manula-fernando-483875283/" target="_blank" class="contact-link">
-                                <svg class="link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-                                    <polyline points="15,3 21,3 21,9"></polyline>
-                                    <line x1="10" y1="14" x2="21" y2="3"></line>
-                                </svg>
-                                LinkedIn
-                            </a>
-                            <a href="https://github.com/Manula-Fernando" target="_blank" class="contact-link">
-                                <svg class="link-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                    <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
-                                    <polyline points="15,3 21,3 21,9"></polyline>
-                                    <line x1="10" y1="14" x2="21" y2="3"></line>
-                                </svg>
-                                GitHub
-                            </a>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </header>
-
-        <!-- Navigation Tabs -->
-        <nav class="nav-tabs">
-            <div class="nav-container">
-                <button class="tab-btn active" data-tab="profile">Profile</button>
-                <button class="tab-btn" data-tab="experience">Experience</button>
-                <button class="tab-btn" data-tab="education">Education</button>
-                <button class="tab-btn" data-tab="skills">Skills</button>
-                <button class="tab-btn" data-tab="projects">Projects</button>
-                <button class="tab-btn" data-tab="certifications">Certifications</button>
-                <button class="tab-btn" data-tab="activities">Activities</button>
-            </div>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#090b12" />
+    <meta name="description" content="The portfolio of Manula Fernando — aspiring AI Engineer focused on agentic AI, multimodal RAG, document intelligence, and applied machine learning." />
+    <title>Manula Fernando — AI & Data Science</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas class="ambient-canvas" aria-hidden="true"></canvas>
+    <div class="site-shell">
+      <header class="topbar">
+        <a class="wordmark" href="#home" aria-label="Manula Fernando home"><span class="wordmark-mark">mf</span><span>MANULA FERNANDO</span></a>
+        <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+        <nav class="nav" aria-label="Main navigation">
+          <a href="#about">About</a><a href="#experience">Experience</a><a href="#work">Selected work</a><a href="#skills">Skills</a>
+          <a class="nav-contact" href="mailto:wwmsfernando@gmail.com">Let's talk <span aria-hidden="true">↗</span></a>
         </nav>
+      </header>
 
-        <main class="main-content">
-            <!-- Profile Tab -->
-            <section id="profile" class="tab-content active">
-                <h2 class="section-title">PROFILE</h2>
-                <div class="content-card">
-                    <p class="profile-text">
-                        I’m an AI Intern at LOLC Technologies and a BSc (Hons) Data Science student at Coventry University (NIBM, Sri Lanka). Passionate about Machine Learning, NLP, and LLMs, I enjoy building AI solutions that turn data into real impact. Skilled in Python, SQL, Spark, Tableau, and cloud tools, I’m eager to keep learning, innovating, and growing into a professional AI engineer and data scientist.
-                    </p>
-                </div>
-            </section>
-
-            <!-- Experience Tab -->
-            <section id="experience" class="tab-content">
-                <h2 class="section-title">Experience</h2>
-                <div class="education-list">
-                    <div class="education-item">
-                        <h3 class="education-title">AI Intern</h3>
-                        <p class="education-date">LOLC Technologies · Internship | Sep 2025 - Present · 5 mos</p>
-                        <p class="education-details">Contributing to AI-driven solutions in the finance and technology domain, focusing on machine learning, large language models, and cloud-based applications. Gaining hands-on experience with real-world data and enterprise AI systems at LOLC Technologies.</p>
-                    </div>
-                    <div class="education-item">
-                        <h3 class="education-title">Undergraduate</h3>
-                        <p class="education-date">National Institute of Business Management (NIBM - Sri Lanka) · Full-time | Mar 2023 - Present · 2 yrs 11 mos</p>
-                        <p class="education-details">As an undergraduate in Data Science at NIBM (affiliated with Coventry University), I have developed a solid foundation in key areas such as Machine Learning, Natural Language Processing, and Artificial Intelligence. My coursework and projects have equipped me with practical skills in programming languages including Python and R, and proficiency in essential libraries like NumPy, Pandas, Scikit-Learn, TensorFlow, and Keras. I have gained experience working with big data technologies such as AWS, Hadoop, and PySpark, and have applied statistical modeling, data cleaning, feature engineering, and hypothesis testing techniques to real-world datasets. Additionally, I am skilled in data visualization using tools like Dash, Power BI, and Tableau, enabling me to communicate complex data insights effectively. Beyond technical expertise, I have honed my teamwork, leadership, and communication skills through active participation in university clubs and collaborative projects. This comprehensive learning experience has prepared me to tackle interdisciplinary challenges and contribute meaningfully in industrial placements.</p>
-                    </div>
-                    <div class="education-item">
-                        <h3 class="education-title">Part Time Exam Invigilator</h3>
-                        <p class="education-date">ACBT · Part-time | May 2025 - Present · 9 mos</p>
-                        <p class="education-details">As a dedicated Part-Time Exam Invigilator at ACBT Colombo, I ensure fair and smooth exam conduct with a strong focus on 🎯 academic integrity and 🧩 attention to detail. From setting up rooms 🪑 to verifying IDs 🆔 and monitoring test-takers 👁️‍🗨️, I uphold strict exam protocols 📋 and maintain a calm, focused environment 🌟. 💼 Proud to support student success and ACBT’s commitment to excellence. 🤝 Open to opportunities in educational admin & exam supervision.</p>
-                    </div>
-                </div>
-            </section>
-
-            <!-- Education Tab -->
-            <section id="education" class="tab-content">
-                <h2 class="section-title">EDUCATION</h2>
-                <div class="education-list">
-                    <div class="education-item">
-                        <h3 class="education-title">Bachelor of Science Degree(Hons), Data Science</h3>
-                        <p class="education-date">NATIONAL INSTITUTE OF BUSINESS MANAGEMENT (NIBM - SRI LANKA) | 2023 - 2026</p>
-                    </div>
-
-                    <div class="education-item">
-                        <h3 class="education-title">AWS Cloud Foundations Preparation Course, Cloud Computing</h3>
-                        <p class="education-date">UNIVERSITY OF MORATUWA | Apr 2025 - Aug 2025</p>
-                    </div>
-
-                    <div class="education-item">
-                        <h3 class="education-title">Training Course on Data Science with Python</h3>
-                        <p class="education-date">UNIVERSITY OF COLOMBO SCHOOL OF COMPUTING | Sep 2023 - Nov 2023</p>
-                    </div>
-
-                    <div class="education-item">
-                        <h3 class="education-title">Advanced Level, Physical Sciences</h3>
-                        <p class="education-date">ST. SEBASTIAN'S COLLEGE | Feb 2007 - Mar 2023</p>
-                    </div>
-
-                    <div class="education-item">
-                        <h3 class="education-title">Diploma of Education, Information Technology</h3>
-                        <p class="education-date">BCAS CAMPUS | Dec 2019 - Jun 2020</p>
-                    </div>
-
-                    <div class="education-item">
-                        <h3 class="education-title">Certificate Program, English Language and Literature, General</h3>
-                        <p class="education-date">BCAS CAMPUS | Dec 2019</p>
-                    </div>
-                </div>
-            </section>
-
-            <!-- Skills Tab -->
-            <section id="skills" class="tab-content">
-                <div class="skills-grid">
-                    <!-- Technical Skills -->
-                    <div class="technical-skills">
-                        <h2 class="section-title">TECHNICAL SKILLS</h2>
-                        
-                        <div class="skill-category">
-                            <h3 class="category-title">AI/ML</h3>
-                            <div class="skills-row">
-                                <div class="skill-card" data-skill="ai">
-                                    <div class="skill-header">
-                                        <div class="skill-icon">
-                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path>
-                                            </svg>
-                                        </div>
-                                        <h4 class="skill-name">Artificial Intelligence</h4>
-                                    </div>
-                                    <p class="skill-desc">AI Agents, Compound AI Systems, Deep Learning, Neural Networks, TensorFlow, PyTorch, MLOps, Computer Vision, Document Data Extraction</p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="skill-category">
-                            <h3 class="category-title">Data Science/Big Data</h3>
-                            <div class="skills-row">
-                                <div class="skill-card" data-skill="data-science">
-                                    <div class="skill-header">
-                                        <div class="skill-icon">
-                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                                <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
-                                                <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
-                                                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
-                                            </svg>
-                                        </div>
-                                        <h4 class="skill-name">Data Science</h4>
-                                    </div>
-                                    <p class="skill-desc">Data Engineering, Big Data, Apache Spark, Apache Kafka, Hadoop, MapReduce, Data Analysis, Data Modeling, Data Visualization, MongoDB</p>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="skill-category">
-                            <h3 class="category-title">Programming/Tools</h3>
-                            <div class="skills-row">
-                                <div class="skill-card" data-skill="python">
-                                    <div class="skill-header">
-                                        <div class="skill-icon">
-                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                                <polyline points="16,18 22,12 16,6"></polyline>
-                                                <polyline points="8,6 2,12 8,18"></polyline>
-                                            </svg>
-                                        </div>
-                                        <h4 class="skill-name">Python</h4>
-                                    </div>
-                                </div>
-                                <div class="skill-card" data-skill="r">
-                                    <div class="skill-header">
-                                        <div class="skill-icon">
-                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                                <line x1="18" y1="20" x2="18" y2="10"></line>
-                                                <line x1="12" y1="20" x2="12" y2="4"></line>
-                                                <line x1="6" y1="20" x2="6" y2="14"></line>
-                                            </svg>
-                                        </div>
-                                        <h4 class="skill-name">R Programming</h4>
-                                    </div>
-                                </div>
-                                <div class="skill-card" data-skill="sql">
-                                    <div class="skill-header">
-                                        <div class="skill-icon">
-                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                                <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
-                                                <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
-                                                <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
-                                            </svg>
-                                        </div>
-                                        <h4 class="skill-name">SQL</h4>
-                                    </div>
-                                </div>
-                                <div class="skill-card" data-skill="git">
-                                    <div class="skill-header">
-                                        <div class="skill-icon">
-                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                                <line x1="6" y1="3" x2="6" y2="15"></line>
-                                                <circle cx="18" cy="6" r="3"></circle>
-                                                <circle cx="6" cy="18" r="3"></circle>
-                                                <path d="M18 9a9 9 0 0 1-9 9"></path>
-                                            </svg>
-                                        </div>
-                                        <h4 class="skill-name">Git & GitHub</h4>
-                                    </div>
-                                </div>
-                                 <div class="skill-card" data-skill="docker">
-                                    <div class="skill-header">
-                                        <div class="skill-icon">
-                                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-archive"><polyline points="21 8 21 21 3 21 3 8"></polyline><rect x="1" y="3" width="22" height="5"></rect><line x1="10" y1="12" x2="14" y2="12"></line></svg>
-                                        </div>
-                                        <h4 class="skill-name">Docker</h4>
-                                    </div>
-                                </div>
-                                <div class="skill-card" data-skill="dvc">
-                                    <div class="skill-header">
-                                        <div class="skill-icon">
-                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path></svg>
-                                        </div>
-                                        <h4 class="skill-name">DVC</h4>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="skill-category">
-                            <h3 class="category-title">Cloud</h3>
-                            <div class="skills-row">
-                                <div class="skill-card" data-skill="aws">
-                                    <div class="skill-header">
-                                        <div class="skill-icon">
-                                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                                                <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path>
-                                            </svg>
-                                        </div>
-                                        <h4 class="skill-name">AWS</h4>
-                                    </div>
-                                </div>
-                                 <div class="skill-card" data-skill="azure">
-                                    <div class="skill-header">
-                                        <div class="skill-icon">
-                                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-cloud"><path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path></svg>
-                                        </div>
-                                        <h4 class="skill-name">Azure</h4>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        
-                        <div class="skill-category">
-                            <h3 class="category-title">Web Development</h3>
-                            <div class="skills-row">
-                                <div class="skill-card" data-skill="django">
-                                    <div class="skill-header">
-                                        <div class="skill-icon">
-                                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-code"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
-                                        </div>
-                                        <h4 class="skill-name">Django</h4>
-                                    </div>
-                                </div>
-                                <div class="skill-card" data-skill="css">
-                                    <div class="skill-header">
-                                        <div class="skill-icon">
-                                           <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-layout"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="3" y1="9" x2="21" y2="9"></line><line x1="9" y1="21" x2="9" y2="9"></line></svg>
-                                        </div>
-                                        <h4 class="skill-name">CSS</h4>
-                                    </div>
-                                </div>
-                                <div class="skill-card" data-skill="html">
-                                    <div class="skill-header">
-                                        <div class="skill-icon">
-                                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-file-text"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
-                                        </div>
-                                        <h4 class="skill-name">HTML</h4>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Soft Skills -->
-                    <div class="soft-skills">
-                        <h2 class="section-title">SOFT SKILLS</h2>
-                        <div class="content-card">
-                            <div class="soft-skills-list">
-                                <div class="soft-skill-item">
-                                    <div class="skill-dot"></div>
-                                    <span>Communication</span>
-                                </div>
-                                <div class="soft-skill-item">
-                                    <div class="skill-dot"></div>
-                                    <span>Teamwork</span>
-                                </div>
-                                <div class="soft-skill-item">
-                                    <div class="skill-dot"></div>
-                                    <span>Leadership</span>
-                                </div>
-                                <div class="soft-skill-item">
-                                    <div class="skill-dot"></div>
-                                    <span>Problem Solving</span>
-                                </div>
-                                <div class="soft-skill-item">
-                                    <div class="skill-dot"></div>
-                                    <span>Time Management</span>
-                                </div>
-                                <div class="soft-skill-item">
-                                    <div class="skill-dot"></div>
-                                    <span>Adaptability</span>
-                                </div>
-                                <div class="soft-skill-item">
-                                    <div class="skill-dot"></div>
-                                    <span>Attention to Detail</span>
-                                </div>
-                                 <div class="soft-skill-item">
-                                    <div class="skill-dot"></div>
-                                    <span>Project Management</span>
-                                </div>
-                                 <div class="soft-skill-item">
-                                    <div class="skill-dot"></div>
-                                    <span>Team Leadership</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </section>
-
-            <!-- Activities Tab -->
-            <section id="activities" class="tab-content">
-                <h2 class="section-title">ACTIVITIES & INTERESTS</h2>
-                <div class="activities-list">
-                    <div class="activity-item">
-                        <p>• Secretary of the Data Scientist’s Club of NIBM (Apr 2024 - May 2025)</p>
-                    </div>
-                    <div class="activity-item">
-                        <p>• Committee Member of the Rotaract Club of NIBM (Feb 2022 - Present)</p>
-                    </div>
-                    <div class="activity-item">
-                        <p>• Student Volunteer at Rotaract Club of NIBM (Jun 2023 - Present)</p>
-                    </div>
-                </div>
-            </section>
-
-            <!-- Projects Tab -->
-            <section id="projects" class="tab-content">
-    <h2 class="section-title">PROJECT HIGHLIGHTS</h2>
-    <div class="projects-list">
-        <!-- Project 1 -->
-        <div class="project-item">
-            <h3 class="project-title">TweetPulse Pro - Real-Time Twitter Sentiment Analytics</h3>
-            <p class="project-subtitle">Aug 2025 - Present</p>
-            <button class="project-toggle-btn" data-target="project-1-details">View Details</button>
-            <div id="project-1-details" class="project-details" style="display: none;">
-                <p class="project-desc">TweetPulse Pro is a real-time sentiment analytics platform for Twitter. It ingests live data with Apache Kafka, classifies sentiment with PySpark ML, stores results in MongoDB, and visualizes insights in a modern Django dashboard.</p>
-                <p><b>Technologies Used:</b> Python, Apache Spark (PySpark), Apache Kafka, MongoDB, Django, Flask, Docker, Chart.js</p>
-                <a href="https://github.com/Manula-Fernando/TweetPulse-Pro" target="_blank" class="project-link">View on GitHub</a>
+      <main>
+        <section class="hero section-wrap" id="home">
+          <div class="hero-copy reveal">
+            <div class="eyebrow"><span class="status-dot"></span> AI ENGINEER <i></i> DATA SCIENCE</div>
+            <h1>Engineering AI<br />for <span class="gradient-text">real work.</span></h1>
+            <p class="hero-intro">Hey, I'm Manula — an aspiring AI Engineer focused on agentic systems, multimodal retrieval, and production-ready machine learning. I turn complex data and documents into useful, reliable tools.</p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#work">Explore my work <span aria-hidden="true">↓</span></a>
+              <a class="button button-quiet" href="Manula-Fernando-CV.pdf" target="_blank" rel="noopener">View my CV <span aria-hidden="true">↗</span></a>
             </div>
-        </div>
-        <!-- Project 2 -->
-        <div class="project-item">
-            <h3 class="project-title">Ko Mask: A Face Mask Detection using YOLOv8s model and MLops</h3>
-            <p class="project-subtitle">Jun 2025 - Present</p>
-            <button class="project-toggle-btn" data-target="project-2-details">View Details</button>
-            <div id="project-2-details" class="project-details" style="display: none;">
-                 <p class="project-desc">Ko Mask is an end-to-end MLOps project for face mask detection. It features automated model training (YOLOv8s), inference APIs, monitoring dashboards, and drift detection, all orchestrated with Docker, DVC, and CI/CD best practices.</p>
-                <p><b>Technologies Used:</b> MLOps, CI/CD, Docker, DVC, GitHub Actions, System Monitoring, Test Automation, Computer Vision</p>
-                 <a href="https://github.com/Manula-Fernando/ko-mask-face-mask-detection-using-YOLOv8s-model-and-MLops" target="_blank" class="project-link">Explore on GitHub</a>
+            <div class="hero-meta"><span>BASED IN MORATUWA, SRI LANKA</span><span class="meta-line"></span><span>AGENTIC AI · MULTIMODAL RAG</span></div>
+          </div>
+          <div class="hero-art reveal" aria-label="Animated data visualization">
+            <div class="art-glow"></div>
+            <div class="profile-badge"><img src="profile.jpg" alt="Portrait of Manula Fernando" /></div>
+            <div class="orbit orbit-one"><span></span></div><div class="orbit orbit-two"><span></span></div>
+            <div class="core-card">
+              <div class="core-top"><span class="live-label"><i></i> SYSTEM ONLINE</span><span class="mono">MF / 01</span></div>
+              <div class="core-visual">
+                <div class="visual-grid"></div>
+                <div class="signal signal-a"></div><div class="signal signal-b"></div><div class="signal signal-c"></div>
+                <div class="core-ring"><div class="core-center"><span>AI</span><small>IN MOTION</small></div></div>
+                <span class="data-label label-one">LEARN<span>01</span></span><span class="data-label label-two">BUILD<span>02</span></span><span class="data-label label-three">SHIP<span>03</span></span>
+                <svg class="waveform" viewBox="0 0 400 82" preserveAspectRatio="none" aria-hidden="true"><path d="M0 48h70l14-23 19 44 20-58 24 50 19-25h45l16-14 15 25 16-16 19 17h123" /></svg>
+              </div>
+              <div class="core-bottom"><span>IDEAS → IMPACT</span><span class="mono">LAT 06.77° N</span></div>
             </div>
-        </div>
-        <!-- Project 3 -->
-        <div class="project-item">
-            <h3 class="project-title">FinSight AI: Financial Document Classifier + Privacy OCR</h3>
-            <button class="project-toggle-btn" data-target="project-3-details">View Details</button>
-            <div id="project-3-details" class="project-details" style="display: none;">
-                 <p class="project-desc">FinSight AI classifies scanned financial documents (bank statements, salary slips, income tax returns, utility bills, cheques, etc.) and extracts key fields (amounts, dates, invoice numbers) using pluggable OCR backends.</p>
-                <p><b>Technologies Used:</b> Text Extraction, Financial Document Classification using ML</p>
-                 <a href="https://github.com/Manula-Fernando/finsight-ai-financial-doc-classifier" target="_blank" class="project-link">Explore on GitHub</a>
+            <div class="float-tag tag-python"><b>Py</b><span>Python</span></div><div class="float-tag tag-data"><b>⌘</b><span>Data + AI</span></div>
+            <div class="art-caption">A curious mind.<br /><span>A builder's mindset.</span></div>
+          </div>
+          <a class="scroll-cue" href="#about"><span></span> SCROLL TO EXPLORE</a>
+        </section>
+
+        <section class="about section-wrap section-block" id="about">
+          <div class="section-kicker reveal">01 / A LITTLE ABOUT ME</div>
+          <div class="about-grid">
+            <h2 class="reveal">Building AI<br />that works in the <span class="gradient-text">real world.</span></h2>
+            <div class="about-copy reveal"><p>My Data Science training at NIBM and Coventry University sits alongside my work as an aspiring AI Engineer. I focus on agentic AI, multimodal RAG, document intelligence, and reliable machine learning systems.</p><p>During my AI Engineering internship at LOLC Technologies, I contributed to AI systems for document compliance, multilingual document intelligence, fraud detection, and contact-centre analytics. I care about building systems that are measurable, responsible, and useful to the people relying on them.</p>
+              <div class="about-facts"><div><span class="fact-index">01</span><span>Agentic AI & multi-agent systems</span></div><div><span class="fact-index">02</span><span>Multimodal RAG & document intelligence</span></div><div><span class="fact-index">03</span><span>Research, MLOps & responsible AI</span></div></div>
             </div>
-        </div>
-        <!-- Project 4 -->
-        <div class="project-item">
-            <h3 class="project-title">SerenDipity InsiGhts: Sri Lanka Tourism Dashboard 🌴</h3>
-            <button class="project-toggle-btn" data-target="project-4-details">View Details</button>
-            <div id="project-4-details" class="project-details" style="display: none;">
-                 <p class="project-desc">SerenDipity InsiGhts is an interactive data visualization platform built with Dash and Plotly that provides comprehensive analytics on tourist arrivals to Sri Lanka.</p>
-                <p><b>Technologies Used:</b> DASH, Plotly, Tourism Data Analysis</p>
-                 <a href="https://github.com/Manula-Fernando/SerenDipity-Insights" target="_blank" class="project-link">Explore on GitHub</a>
-            </div>
-        </div>
+          </div>
+        </section>
+
+        <section class="experience section-wrap section-block" id="experience">
+          <div class="section-kicker reveal">02 / THE JOURNEY</div>
+          <div class="section-heading reveal"><h2>Experience & education</h2><p>Learning by doing, growing with every project.</p></div>
+          <div class="timeline">
+            <article class="timeline-item reveal"><div class="timeline-date">SEP 2025 — SEP 2026</div><div class="timeline-marker"><span></span></div><div class="timeline-card"><div class="timeline-title"><div><span class="card-type">EXPERIENCE</span><h3>AI Engineer Intern</h3></div><img src="img/lolc-logo.png" alt="LOLC Technologies" /></div><p>LOLC Technologies · Built and contributed to enterprise AI initiatives across document compliance, multilingual document intelligence, fraud detection, contact-centre analytics, recruitment, and financial analysis. Work included multi-agent systems, custom OCR, and cloud-based ML.</p><div class="chips"><span>Agentic AI</span><span>Document AI</span><span>Azure</span></div></div></article>
+            <article class="timeline-item reveal"><div class="timeline-date">MAR 2023 — 2026</div><div class="timeline-marker"><span></span></div><div class="timeline-card"><div class="timeline-title"><div><span class="card-type">EDUCATION</span><h3>BSc (Hons) Data Science</h3></div><div class="education-logos"><img src="img/nibm-logo.png" alt="NIBM" /><img src="img/coventry-logo.png" alt="Coventry University" /></div></div><p>National Institute of Business Management · Coventry University, UK. Core modules completed in Machine Learning, Big Data, AI, and Deep Learning.</p><div class="chips"><span>Data Science</span><span>Research</span><span>Applied ML</span></div></div></article>
+            <article class="timeline-item reveal"><div class="timeline-date">MAR 2023 — JUN 2025</div><div class="timeline-marker"><span></span></div><div class="timeline-card"><div class="timeline-title"><div><span class="card-type">EDUCATION</span><h3>Higher National & Advanced Diploma in Data Science</h3></div></div><p>National Institute of Business Management · Advanced Diploma completed with Merit.</p></div></article>
+          </div>
+        </section>
+
+        <section class="work section-wrap section-block" id="work">
+          <div class="section-kicker reveal">03 / SELECTED WORK</div>
+          <div class="section-heading reveal"><h2>Ideas made tangible.</h2><p>Applied AI, computer vision, and real-time data systems.</p></div>
+          <div class="project-grid">
+            <article class="project-card project-featured reveal"><div class="project-art art-mask"><div class="scan-frame"><span class="scan-corner"></span><span class="scan-face">✳</span><span class="scan-line"></span><small>TEA LEAF ANALYSIS</small></div><div class="art-orb orb-purple"></div></div><div class="project-info"><div class="project-topline"><span>01 / BSC CAPSTONE · COMPUTER VISION</span><a href="https://github.com/Manula-Fernando/teavisionAI-vision-unet-segmentation-for-tea-leaves" target="_blank" rel="noopener" aria-label="Open TeaVision AI on GitHub">↗</a></div><h3>TeaVision AI</h3><p>A deep learning pipeline for tea leaf disease segmentation and classification, paired with a multi-agent treatment advisor. The CV reports 91.2% sensitivity and 96.1% classification accuracy.</p><div class="chips"><span>EfficientNet-B3</span><span>SCSE</span><span>LangGraph</span><span>ChromaDB</span></div></div></article>
+            <article class="project-card reveal"><div class="project-art art-doc"><div class="doc-stack"><div class="doc-sheet"><span></span><span></span><span></span><b>AI</b></div><div class="doc-scan">TRIAGE<br /><strong>↗</strong></div></div><div class="art-orb orb-cyan"></div></div><div class="project-info"><div class="project-topline"><span>02 / MULTI-AGENT AI</span><a href="https://github.com/Manula-Fernando/hospital-agentic-system" target="_blank" rel="noopener" aria-label="Open Hospital Triage Agentic System on GitHub">↗</a></div><h3>Hospital Triage Agent</h3><p>A privacy-focused supervisor-worker system for patient intake, guideline research, and clinical report generation.</p><div class="chips"><span>LangGraph</span><span>Ollama</span><span>Streamlit</span></div></div></article>
+            <article class="project-card reveal"><div class="project-art art-pulse"><div class="chart-label">LIVE SENTIMENT <span>● STREAM</span></div><div class="pulse-chart"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="chart-foot"><span>POSITIVE</span><span>NEUTRAL</span><span>NEGATIVE</span></div></div><div class="project-info"><div class="project-topline"><span>03 / REAL-TIME ANALYTICS</span><a href="https://github.com/Manula-Fernando/TweetPulse-Pro" target="_blank" rel="noopener" aria-label="Open TweetPulse Pro on GitHub">↗</a></div><h3>TweetPulse Pro</h3><p>A real-time sentiment analytics platform built around a streaming data pipeline and interactive dashboard.</p><div class="chips"><span>Kafka</span><span>PySpark</span><span>MongoDB</span></div></div></article>
+            <article class="project-card reveal"><div class="project-art art-doc"><div class="doc-stack"><div class="doc-sheet"><span></span><span></span><span></span><b>•••</b></div><div class="doc-scan">OCR<br /><strong>↗</strong></div></div><div class="art-orb orb-cyan"></div></div><div class="project-info"><div class="project-topline"><span>04 / DOCUMENT AI</span><a href="https://github.com/Manula-Fernando/finsight-ai-financial-doc-classifier" target="_blank" rel="noopener" aria-label="Open FinSight AI on GitHub">↗</a></div><h3>FinSight AI</h3><p>Classifies financial documents and extracts useful fields with privacy-aware OCR and model tracking.</p><div class="chips"><span>PyTorch</span><span>MLflow</span><span>OCR</span></div></div></article>
+          </div>
+          <a class="all-projects" href="https://github.com/Manula-Fernando?tab=repositories" target="_blank" rel="noopener">More on GitHub <span>↗</span></a>
+        </section>
+
+        <section class="research section-wrap section-block" id="research">
+          <div class="section-kicker reveal">04 / RESEARCH & PUBLICATIONS</div>
+          <article class="research-card reveal"><div class="research-visual"><div class="research-orbit research-orbit-a"></div><div class="research-orbit research-orbit-b"></div><div class="research-core">N<span>−</span>BEATS</div><div class="research-spark spark-a"></div><div class="research-spark spark-b"></div></div><div class="research-content"><span class="card-type">IEEE Xplore · SLAAI-ICAI 2025</span><h2>Forecasting through structural breaks.</h2><h3>TL-NBEATS: An Interpretable Transfer Learning Framework for Forecasting Sri Lankan Tourist Arrivals Under Structural Breaks</h3><p>A two-stage transfer learning approach for tourism time series forecasting, designed to adapt across the disruption caused by structural breaks while preserving trend and seasonality interpretation.</p><div class="research-metrics"><div><strong>59.7%</strong><span>ERROR REDUCTION</span></div><div><strong>0.866</strong><span>R²</span></div><div><strong>7.55%</strong><span>MAPE</span></div></div><a class="research-link" href="https://doi.org/10.1109/SLAAI-ICAI68534.2025.11318501" target="_blank" rel="noopener">Read the IEEE paper <span>↗</span></a></div></article>
+          <p class="research-next reveal"><span class="status-dot"></span> Ongoing research: sentiment-enhanced N-BEATSx tourism demand forecasting with 40+ external variables.</p>
+        </section>
+
+        <section class="skills section-wrap section-block" id="skills">
+          <div class="section-kicker reveal">05 / MY TOOLKIT</div><div class="section-heading reveal"><h2>Tools for the curious.</h2><p>The technologies I use to explore, build, and make sense of data.</p></div>
+          <div class="skills-grid">
+            <article class="skill-panel reveal"><span class="skill-number">01</span><h3>AI & machine learning</h3><p>From experiments to applied models.</p><div class="skill-tags"><span>Agentic AI</span><span>Multi-agent systems</span><span>Deep Learning</span><span>NLP</span><span>LLMs</span><span>RAG</span><span>LangGraph</span><span>PyTorch</span><span>TensorFlow</span><span>Scikit-learn</span></div></article>
+            <article class="skill-panel reveal"><span class="skill-number">02</span><h3>Data & big data</h3><p>Finding patterns and building reliable flows.</p><div class="skill-tags"><span>Python</span><span>SQL</span><span>PySpark</span><span>Kafka</span><span>Hadoop</span><span>Pandas</span><span>NumPy</span><span>Time series</span></div></article>
+            <article class="skill-panel reveal"><span class="skill-number">03</span><h3>Cloud & engineering</h3><p>Tools for shipping and learning in the cloud.</p><div class="skill-tags"><span>Microsoft Azure</span><span>AWS</span><span>Docker</span><span>FastAPI</span><span>Git</span><span>DVC</span><span>MLflow</span><span>ChromaDB</span></div></article>
+            <article class="skill-panel reveal"><span class="skill-number">04</span><h3>Vision & communication</h3><p>Making complex insights easier to see.</p><div class="skill-tags"><span>Computer vision</span><span>OCR</span><span>Streamlit</span><span>Power BI</span><span>Plotly</span><span>Dash</span><span>Matplotlib</span><span>Technical communication</span></div></article>
+          </div>
+        </section>
+
+        <section class="learning section-wrap section-block">
+          <div class="section-kicker reveal">05 / KEEPING THE MOMENTUM</div><div class="learning-grid">
+          <div class="reveal"><h2>Research led.<br /><span class="gradient-text">Impact measured.</span></h2><p>Some milestones and communities that keep me moving forward.</p></div>
+            <div class="learning-list reveal"><div><span class="learning-icon">✳</span><p><strong>Claude 101 & Claude Code 101</strong><small>Anthropic Academy · 2026</small></p><span class="learning-arrow">↗</span></div><div><span class="learning-icon">✣</span><p><strong>AI Concepts for Developers</strong><small>Microsoft · 2026</small></p><span class="learning-arrow">↗</span></div><div><span class="learning-icon">◉</span><p><strong>AI Practitioner: Ready to Use AI</strong><small>IBM · 2026</small></p><span class="learning-arrow">↗</span></div><div><span class="learning-icon">◌</span><p><strong>Google Cloud Platform Core Modules</strong><small>Google Cloud / Trainocate · 2026</small></p><span class="learning-arrow">↗</span></div><div><span class="learning-icon">◉</span><p><strong>Elements of AI</strong><small>University of Helsinki · 2026</small></p><span class="learning-arrow">↗</span></div><div><span class="learning-icon">☁</span><p><strong>AWS Academy Cloud Foundations</strong><small>Amazon Web Services · 2025</small></p><span class="learning-arrow">↗</span></div><div><span class="learning-icon">⌁</span><p><strong>President, Data Scientists’ Club</strong><small>NIBM · Executive committee · 2024 — Present</small></p><span class="learning-arrow">↗</span></div><div><span class="learning-icon">◎</span><p><strong>NIBM SIAM Student Chapter</strong><small>Member · 2026 — Present</small></p><span class="learning-arrow">↗</span></div><div><span class="learning-icon">◈</span><p><strong>Cybersecurity Fundamentals & ICIP</strong><small>OPSWAT Academy · 2024, 2026</small></p><span class="learning-arrow">↗</span></div></div>
+          </div>
+        </section>
+
+        <section class="contact-section section-wrap" id="contact"><div class="contact-orbit" aria-hidden="true"></div><div class="section-kicker reveal">06 / YOUR TURN</div><div class="contact-content reveal"><h2>Have a good<br />problem to <span class="gradient-text">solve?</span></h2><p>I'm always happy to connect, swap ideas, and explore interesting work.</p><a class="button button-primary" href="mailto:wwmsfernando@gmail.com?subject=Let's%20connect">Start a conversation <span>↗</span></a></div><div class="contact-links reveal"><a href="mailto:wwmsfernando@gmail.com">EMAIL <span>wwmsfernando@gmail.com ↗</span></a><a href="https://www.linkedin.com/in/manula-fernando-483875283/" target="_blank" rel="noopener">LINKEDIN <span>Connect with me ↗</span></a><a href="https://github.com/Manula-Fernando" target="_blank" rel="noopener">GITHUB <span>Explore my code ↗</span></a></div></section>
+      </main>
+      <footer class="footer section-wrap"><a class="wordmark" href="#home"><span class="wordmark-mark">mf</span><span>MANULA FERNANDO</span></a><span>Designed with curiosity & a little bit of code.</span><a href="#home">BACK TO TOP ↑</a></footer>
     </div>
-</section>
-
-<!-- Certifications Tab -->
-<section id="certifications" class="tab-content">
-    <h2 class="section-title">LICENSES & CERTIFICATIONS</h2>
-    <div class="education-list">
-        <div class="education-item">
-            <h3 class="education-title">Elements of AI</h3>
-            <p class="education-date">University of Helsinki | Issued Jan 2026</p>
-        </div>
-        <div class="education-item">
-            <h3 class="education-title">AWS Academy Graduate - AWS Academy Cloud Foundations</h3>
-            <p class="education-date">Amazon Web Services (AWS) | Issued Jun 2025</p>
-        </div>
-        <div class="education-item">
-            <h3 class="education-title">AWS Educate Introduction to Generative AI</h3>
-            <p class="education-date">Amazon Web Services (AWS) | Issued Jun 2025</p>
-        </div>
-        <div class="education-item">
-            <h3 class="education-title">AWS Educate Machine Learning Foundations</h3>
-            <p class="education-date">Amazon Web Services (AWS) | Issued Jun 2025</p>
-        </div>
-        <div class="education-item">
-            <h3 class="education-title">Advanced Diploma in Data Science</h3>
-            <p class="education-date">National Institute of Business Management (NIBM - Sri Lanka) | Issued Aug 2024</p>
-        </div>
-        <div class="education-item">
-            <h3 class="education-title">Training Course in Data Science with Python</h3>
-            <p class="education-date">University of Colombo School of Computing | Issued Nov 2023</p>
-        </div>
-        <div class="education-item">
-            <h3 class="education-title">Python (Basic)</h3>
-            <p class="education-date">HackerRank | Issued Sep 2023</p>
-        </div>
-        <div class="education-item">
-            <h3 class="education-title">Diploma in Infomation Technology</h3>
-            <p class="education-date">BCAS Campus | Issued Oct 2021</p>
-        </div>
-    </div>
-</section>
-
-
-            <!-- Footer -->
-            <footer class="footer">
-                <p>References available upon request</p>
-            </footer>
-        </main>
-    </div>
-
     <script src="script.js"></script>
-</body>
+  </body>
 </html>
-

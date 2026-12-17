@@ -1,146 +1,97 @@
-document.addEventListener("DOMContentLoaded", () => {
-  // --- Tab functionality ---
-  const tabButtons = document.querySelectorAll(".tab-btn");
-  const tabContents = document.querySelectorAll(".tab-content");
+(() => {
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const menuButton = document.querySelector('.menu-toggle');
+  const nav = document.querySelector('.nav');
 
-  tabButtons.forEach((button) => {
-    button.addEventListener("click", function () {
-      const targetTab = this.getAttribute("data-tab");
-      tabButtons.forEach((btn) => btn.classList.remove("active"));
-      tabContents.forEach((content) => content.classList.remove("active"));
-      this.classList.add("active");
-      document.getElementById(targetTab).classList.add("active");
+  menuButton?.addEventListener('click', () => {
+    const isOpen = menuButton.getAttribute('aria-expanded') === 'true';
+    menuButton.setAttribute('aria-expanded', String(!isOpen));
+    menuButton.setAttribute('aria-label', isOpen ? 'Open navigation' : 'Close navigation');
+    nav?.classList.toggle('is-open', !isOpen);
+  });
+
+  nav?.querySelectorAll('a').forEach((link) => {
+    link.addEventListener('click', () => {
+      nav.classList.remove('is-open');
+      menuButton?.setAttribute('aria-expanded', 'false');
+      menuButton?.setAttribute('aria-label', 'Open navigation');
     });
   });
 
-  // --- Skill card interactions ---
-  const skillCards = document.querySelectorAll(".skill-card");
-  skillCards.forEach((card) => {
-    card.addEventListener("mouseenter", function () {
-      this.style.transform = "translateY(-4px)";
-    });
-
-    card.addEventListener("mouseleave", function () {
-      this.style.transform = "translateY(0)";
-    });
-
-    card.addEventListener("click", function () {
-      const skillName = this.querySelector(".skill-name").textContent;
-      const skillDesc = this.querySelector(".skill-desc").textContent;
-      alert(`${skillName}\n\n${skillDesc}`); // In a real app, use a modal
-    });
-  });
-  
-  // --- Project Details Toggle Functionality ---
-  document.querySelectorAll('.project-toggle-btn').forEach(button => {
-    button.addEventListener('click', () => {
-        const targetId = button.getAttribute('data-target');
-        const details = document.getElementById(targetId);
-        if (details) {
-            // Check if it's currently hidden or not set
-            const isHidden = details.style.display === 'none' || details.style.display === '';
-            if (isHidden) {
-                details.style.display = 'block';
-                button.textContent = 'Hide Details';
-            } else {
-                details.style.display = 'none';
-                button.textContent = 'View Details';
-            }
+  const revealItems = document.querySelectorAll('.reveal');
+  if (reduceMotion || !('IntersectionObserver' in window)) {
+    revealItems.forEach((item) => item.classList.add('is-visible'));
+  } else {
+    const observer = new IntersectionObserver((entries, currentObserver) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('is-visible');
+          currentObserver.unobserve(entry.target);
         }
-    });
-  });
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -35px 0px' });
+    revealItems.forEach((item) => observer.observe(item));
+  }
 
-  // --- Smooth scrolling for internal links ---
-  document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
-    anchor.addEventListener("click", function (e) {
-      e.preventDefault();
-      const target = document.querySelector(this.getAttribute("href"));
-      if (target) {
-        target.scrollIntoView({ behavior: "smooth", block: "start" });
-      }
-    });
-  });
+  // Lightweight ambient particles add motion without a third-party animation dependency.
+  const canvas = document.querySelector('.ambient-canvas');
+  const context = canvas?.getContext('2d');
+  if (canvas && context && !reduceMotion) {
+    let width = 0;
+    let height = 0;
+    let points = [];
+    let frame = 0;
+    const pixelRatio = Math.min(window.devicePixelRatio || 1, 1.5);
 
-  // --- Scroll effect for navigation ---
-  let lastScrollTop = 0;
-  const nav = document.querySelector(".nav-tabs");
-  if (nav) {
-    window.addEventListener("scroll", () => {
-        const scrollTop = window.pageYOffset || document.documentElement.scrollTop;
-        if (scrollTop > lastScrollTop && scrollTop > 100) {
-          nav.style.transform = "translateY(-100%)"; // Scrolling down
-        } else {
-          nav.style.transform = "translateY(0)"; // Scrolling up
+    const resize = () => {
+      width = window.innerWidth;
+      height = window.innerHeight;
+      canvas.width = Math.floor(width * pixelRatio);
+      canvas.height = Math.floor(height * pixelRatio);
+      context.setTransform(pixelRatio, 0, 0, pixelRatio, 0, 0);
+      const count = Math.min(48, Math.max(20, Math.floor((width * height) / 28000)));
+      points = Array.from({ length: count }, () => ({
+        x: Math.random() * width,
+        y: Math.random() * height,
+        dx: (Math.random() - 0.5) * 0.24,
+        dy: (Math.random() - 0.5) * 0.24,
+        radius: Math.random() * 1.4 + 0.5,
+      }));
+    };
+
+    const draw = () => {
+      context.clearRect(0, 0, width, height);
+      points.forEach((point, index) => {
+        point.x += point.dx;
+        point.y += point.dy;
+        if (point.x < -10 || point.x > width + 10) point.dx *= -1;
+        if (point.y < -10 || point.y > height + 10) point.dy *= -1;
+        context.beginPath();
+        context.arc(point.x, point.y, point.radius, 0, Math.PI * 2);
+        context.fillStyle = index % 3 === 0 ? 'rgba(109,225,213,.58)' : 'rgba(168,157,255,.46)';
+        context.fill();
+        for (let other = index + 1; other < points.length; other += 1) {
+          const next = points[other];
+          const distance = Math.hypot(point.x - next.x, point.y - next.y);
+          if (distance < 120) {
+            context.beginPath();
+            context.moveTo(point.x, point.y);
+            context.lineTo(next.x, next.y);
+            context.strokeStyle = `rgba(140,157,206,${(1 - distance / 120) * 0.11})`;
+            context.lineWidth = 0.65;
+            context.stroke();
+          }
         }
-        lastScrollTop = scrollTop <= 0 ? 0 : scrollTop; 
+      });
+      frame = window.requestAnimationFrame(draw);
+    };
+
+    resize();
+    draw();
+    window.addEventListener('resize', resize, { passive: true });
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden) window.cancelAnimationFrame(frame);
+      else draw();
     });
   }
-
-  // --- Intersection observer for fade-in animations ---
-  const observerOptions = {
-    threshold: 0.1,
-    rootMargin: "0px 0px -50px 0px",
-  };
-
-  const observer = new IntersectionObserver((entries, observer) => {
-    entries.forEach((entry) => {
-      if (entry.isIntersecting) {
-        entry.target.style.opacity = "1";
-        entry.target.style.transform = "translateY(0)";
-        observer.unobserve(entry.target); // Optional: stop observing once animated
-      }
-    });
-  }, observerOptions);
-
-  document
-    .querySelectorAll(".content-card, .education-item, .skill-card, .activity-item, .project-item")
-    .forEach((el) => {
-      el.style.opacity = "0";
-      el.style.transform = "translateY(20px)";
-      el.style.transition = "opacity 0.6s ease, transform 0.6s ease";
-      observer.observe(el);
-    });
-    
-  // --- Hover effect for profile picture ---
-  const profileImg = document.querySelector(".profile-img");
-  if (profileImg) {
-    profileImg.addEventListener("mouseenter", function () {
-      this.style.transform = "scale(1.05)";
-      this.style.transition = "transform 0.3s ease";
-    });
-
-    profileImg.addEventListener("mouseleave", function () {
-      this.style.transform = "scale(1)";
-    });
-  }
-
-  // --- Typing effect for main title ---
-  const mainTitle = document.querySelector(".main-title");
-  if (mainTitle) {
-    const text = mainTitle.textContent;
-    mainTitle.textContent = "";
-    let i = 0;
-    function typeWriter() {
-      if (i < text.length) {
-        mainTitle.textContent += text.charAt(i);
-        i++;
-        setTimeout(typeWriter, 100);
-      }
-    }
-    setTimeout(typeWriter, 500);
-  }
-
-  particlesJS.load('particles-js', 'particles-config.js', function() {
-    console.log('callback - particles.js config loaded');
-  });
-});
-
-
-// --- Contact button functionality (can stay outside as it's a global function) ---
-function handleContactClick() {
-  const email = "wwmsfernando@gmail.com";
-  const subject = "Contact from CV Website";
-  const body = "Hello Manula,\n\nI found your CV website and would like to get in touch.\n\nBest regards,";
-  const mailtoLink = `mailto:${email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-  window.location.href = mailtoLink;
-}
+})();
