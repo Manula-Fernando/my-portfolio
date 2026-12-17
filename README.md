@@ -1,12 +1,13 @@
 # Manula Fernando — Portfolio
 
-Personal portfolio for Manula Fernando, an AI Engineer based in Sri Lanka.
+Personal portfolio for Manula Fernando, an Associate AI Engineer based in Sri Lanka.
 
 **Live site:** https://manula-fernando.github.io/my-portfolio/
 
 ## Features
 
 - Responsive single-page portfolio with sections for background, experience, projects, skills, and contact.
+- Seven selected portfolio projects and two research works, including the completed 2026 final-year dissertation.
 - Prominent profile portrait and a custom MF SVG brand mark.
 - Animated hero illustration, ambient particle canvas, real project screenshots, and scroll reveal transitions.
 - Pause-motion control, plus support for the operating system's reduced-motion preference.
@@ -15,7 +16,7 @@ Personal portfolio for Manula Fernando, an AI Engineer based in Sri Lanka.
 - CV download and links to GitHub, LinkedIn, and email.
 - Built with HTML, CSS, and vanilla JavaScript; no animation framework required.
 
-The TeaVision, Hospital Triage, TweetPulse, and FinSight cards use presentation images from their linked public project repositories. SerenDipity Insights uses an original illustrated preview rather than a captured dashboard. No employer-internal source files, documents, screenshots, or project records are included in the portfolio.
+The TeaVision, Hospital Triage, TweetPulse, and FinSight cards use presentation images from their linked public project repositories. SerenDipity Insights, Ko Mask, and Focys use clearly labeled original visual previews rather than captured screenshots. No employer-internal source files, documents, screenshots, or project records are included in the portfolio.
 
 ## Run locally
 
