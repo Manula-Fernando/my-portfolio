@@ -115,3 +115,89 @@ body:before{background:radial-gradient(ellipse at 77% 12%,rgba(126,86,226,.24),t
   .footer>span{font-size:9px}.footer>a:last-child{font-size:8px}
 }
 @media(prefers-reduced-motion:reduce){.motion-toggle{display:none}}
+
+/* Stable, readable portfolio layout: keep the profile, visual and work in their own space. */
+.brand-logo{width:36px;height:36px;flex:none}
+.wordmark{gap:9px;font-size:11px}
+.hero{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px}
+.hero h1{font-size:clamp(52px,5.5vw,72px)}
+.hero-intro{font-size:17px;line-height:1.8;color:#c2c7d5}
+.hero-art{height:390px;min-width:0;display:grid;grid-template-columns:minmax(0,1fr) clamp(142px,15vw,178px);gap:12px;align-content:center;align-items:center;justify-items:stretch;transform:none;perspective:none}
+.core-card{grid-column:1;grid-row:1;width:100%;height:276px;min-width:0;transform:none}
+.core-visual{height:184px}
+.core-ring{width:142px;height:142px;left:calc(50% - 71px);top:20px}
+.profile-badge{position:relative;grid-column:2;grid-row:1;top:auto;right:auto;width:100%;height:250px;max-width:178px;transform:none;border-radius:90px 90px 17px 17px}
+.float-tag{z-index:4}
+.art-caption{right:0;bottom:2px}
+.hero-proof{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px;max-width:570px}
+.hero-proof span{padding:8px 11px;border:1px solid rgba(167,139,250,.2);border-radius:999px;background:linear-gradient(120deg,rgba(167,139,250,.09),rgba(102,230,208,.06));color:#c8ccda;font-size:12px;line-height:1.35}
+.hero-proof b{color:#f1f2f7;font-weight:700}
+.hero-proof .open-to-work{color:#aef4e5;border-color:rgba(102,230,208,.25)}
+.open-to-work i{display:inline-block;width:7px;height:7px;margin-right:6px;border-radius:50%;background:#74e3bc;box-shadow:0 0 10px #74e3bc}
+.hero-meta{margin-top:23px;font-size:10px;color:#a5abba;flex-wrap:wrap}
+.about-copy,.timeline-card p,.project-info p,.contact-content p{font-size:15px;color:#c1c6d3}
+.timeline-card p{line-height:1.8}
+.chips span{font-size:11px}
+.project-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.project-card,.project-featured{grid-column:auto;display:flex;flex-direction:column;min-width:0;min-height:0}
+.project-featured .project-art,.project-art{height:auto;min-height:0;aspect-ratio:16/9;flex:none}
+.project-featured .project-info,.project-info{align-self:stretch;padding:21px 22px 23px}
+.project-info h3{font-size:25px}
+.project-info p{font-size:15px;line-height:1.75}
+.project-topline{font-size:10px}
+.project-info .chips{margin-top:16px}
+.media-label{font-size:10px}
+.section-heading p{font-size:15px;color:#c1c6d3}
+.reveal{opacity:1;transform:none}
+@media(max-width:900px){
+  .hero{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+  .hero-art{height:370px;grid-template-columns:minmax(0,1fr) 145px;gap:8px}
+  .core-card{height:260px}
+  .profile-badge{height:218px}
+  .project-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+  .project-info,.project-featured .project-info{padding:18px}
+  .project-info h3{font-size:22px}
+  .project-info p{font-size:14px}
+}
+@media(max-width:680px){
+  .brand-logo{width:32px;height:32px}
+  .wordmark{font-size:10px}
+  .hero{grid-template-columns:minmax(0,1fr);gap:0;padding-bottom:82px}
+  .hero-copy{padding:18px 0 0}
+  .hero h1{font-size:clamp(48px,12vw,66px);margin:22px 0 16px}
+  .hero-intro{font-size:16px;line-height:1.75}
+  .hero-proof{gap:7px;margin-top:17px}
+  .hero-proof span{font-size:11px;padding:7px 9px}
+  .hero-meta{font-size:9px;gap:8px;margin-top:17px}
+  .hero-art{height:276px;width:100%;margin:12px 0 0;grid-template-columns:minmax(0,1fr) 132px;gap:8px}
+  .core-card{height:222px}
+  .core-top,.core-bottom{height:38px;padding-inline:11px;font-size:7px}
+  .core-visual{height:145px}
+  .core-ring{width:112px;height:112px;left:calc(50% - 56px);top:15px}
+  .core-center{width:58px;height:58px}
+  .profile-badge{width:132px;height:196px}
+  .profile-badge figcaption{bottom:11px}
+  .profile-badge figcaption strong{font-size:8px}
+  .profile-badge figcaption span{font-size:6px}
+  .float-tag,.art-caption{display:none}
+  .project-grid{grid-template-columns:minmax(0,1fr);gap:14px}
+  .project-art,.project-featured .project-art{aspect-ratio:16/9}
+  .project-info,.project-featured .project-info{padding:19px}
+  .project-info h3{font-size:22px}
+  .project-info p{font-size:14px;line-height:1.75}
+  .chips span{font-size:10px}
+  .section-heading{align-items:flex-start;flex-direction:column;gap:8px;margin-bottom:28px}
+  .section-heading p{font-size:14px}
+}
+@media(prefers-reduced-motion:reduce){.profile-badge,.core-ring,.core-ring:after,.status-dot,.open-to-work i{animation:none!important}}
+.tourism-preview{display:grid;place-items:center;isolation:isolate;padding:12px;background:radial-gradient(ellipse at 70% 18%,rgba(102,230,208,.16),transparent 48%),linear-gradient(135deg,#19172a,#101621 70%)}
+.tourism-window{position:relative;width:min(94%,470px);padding:13px 15px 10px;border:1px solid rgba(183,192,220,.2);border-radius:9px;background:linear-gradient(145deg,rgba(29,34,51,.98),rgba(15,19,30,.98));box-shadow:0 14px 36px rgba(0,0,0,.35);overflow:hidden}
+.tourism-window:before{content:"";position:absolute;inset:42px 0 25px;background:repeating-linear-gradient(to bottom,transparent 0 24px,rgba(182,194,222,.08) 25px 26px);pointer-events:none}
+.tourism-window-head,.tourism-kpis,.tourism-years{position:relative;z-index:1;display:flex;align-items:center;justify-content:space-between}
+.tourism-window-head>span{font-size:13px;font-weight:800;color:#f2f3f7}.tourism-window-head>span b{color:#ffb26b}.tourism-window-head i,.tourism-kpis small,.tourism-years{font:8px var(--mono);letter-spacing:.09em;color:#9fa8bc;font-style:normal}
+.tourism-kpis{justify-content:flex-start;gap:26px;margin-top:14px}.tourism-kpis span{display:grid;gap:3px}.tourism-kpis small{font-size:7px;color:#8692a9}.tourism-kpis b{font-size:10px;color:#dbe3ed;font-weight:600}
+.tourism-window svg{position:relative;z-index:1;display:block;width:100%;height:88px;margin-top:3px;overflow:visible}.tourism-area{fill:url(#tourismFill)}.tourism-line{fill:none;stroke:url(#tourismLine);stroke-width:3;stroke-linecap:round;stroke-dasharray:700;stroke-dashoffset:700;animation:tourismDraw 4s ease-in-out infinite alternate}
+.tourism-years{padding-top:2px;font-size:7px;color:#8994a9}
+@keyframes tourismDraw{to{stroke-dashoffset:0}}
+@media(max-width:680px){.tourism-window{padding:11px 12px 8px}.tourism-window svg{height:76px}.tourism-kpis{gap:16px}.tourism-kpis b{font-size:9px}}
+@media(prefers-reduced-motion:reduce){.tourism-line{animation:none;stroke-dashoffset:0}}

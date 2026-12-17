@@ -15,7 +15,7 @@ Personal portfolio for Manula Fernando, an aspiring AI Engineer based in Sri Lan
 - CV download and links to GitHub, LinkedIn, and email.
 - Built with HTML, CSS, and vanilla JavaScript; no animation framework required.
 
-Project screenshots in `img/projects/` are presentation images from the linked public project repositories. No internal source files or project records are included in the portfolio.
+The TeaVision, Hospital Triage, TweetPulse, and FinSight cards use presentation images from their linked public project repositories. SerenDipity Insights uses an original illustrated preview rather than a captured dashboard. No employer-internal source files, documents, screenshots, or project records are included in the portfolio.
 
 ## Run locally
 
