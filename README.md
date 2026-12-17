@@ -1,6 +1,6 @@
 # Manula Fernando — Portfolio
 
-Personal portfolio for Manula Fernando, an aspiring AI Engineer based in Sri Lanka.
+Personal portfolio for Manula Fernando, an AI Engineer based in Sri Lanka.
 
 **Live site:** https://manula-fernando.github.io/my-portfolio/
 
