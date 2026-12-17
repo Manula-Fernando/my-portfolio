@@ -7,11 +7,15 @@ Personal portfolio for Manula Fernando, an aspiring AI Engineer based in Sri Lan
 ## Features
 
 - Responsive single-page portfolio with sections for background, experience, projects, skills, and contact.
-- Animated hero illustration, ambient particle canvas, project visuals, and scroll reveal transitions.
+- Prominent profile portrait and a custom MF SVG brand mark.
+- Animated hero illustration, ambient particle canvas, real project screenshots, and scroll reveal transitions.
+- Pause-motion control, plus support for the operating system's reduced-motion preference.
 - Research highlight for the published TL-NBEATS paper on forecasting Sri Lankan tourist arrivals.
 - Reduced-motion support and mobile navigation.
 - CV download and links to GitHub, LinkedIn, and email.
 - Built with HTML, CSS, and vanilla JavaScript; no animation framework required.
+
+Project screenshots in `img/projects/` are presentation images from the linked public project repositories. No internal source files or project records are included in the portfolio.
 
 ## Run locally
 

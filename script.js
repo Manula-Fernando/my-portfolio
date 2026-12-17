@@ -2,6 +2,20 @@
   const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const menuButton = document.querySelector('.menu-toggle');
   const nav = document.querySelector('.nav');
+  const motionButton = document.querySelector('.motion-toggle');
+  let motionPaused = false;
+  let pauseAmbient = () => {};
+  let resumeAmbient = () => {};
+
+  motionButton?.addEventListener('click', () => {
+    motionPaused = !motionPaused;
+    document.body.classList.toggle('motion-paused', motionPaused);
+    motionButton.setAttribute('aria-pressed', String(motionPaused));
+    motionButton.setAttribute('aria-label', motionPaused ? 'Resume animations' : 'Pause animations');
+    motionButton.querySelector('span:last-child').textContent = motionPaused ? 'Resume motion' : 'Pause motion';
+    if (motionPaused) pauseAmbient();
+    else resumeAmbient();
+  });
 
   menuButton?.addEventListener('click', () => {
     const isOpen = menuButton.getAttribute('aria-expanded') === 'true';
@@ -60,6 +74,7 @@
     };
 
     const draw = () => {
+      if (motionPaused || document.hidden) return;
       context.clearRect(0, 0, width, height);
       points.forEach((point, index) => {
         point.x += point.dx;
@@ -88,10 +103,12 @@
 
     resize();
     draw();
+    pauseAmbient = () => window.cancelAnimationFrame(frame);
+    resumeAmbient = () => draw();
     window.addEventListener('resize', resize, { passive: true });
     document.addEventListener('visibilitychange', () => {
-      if (document.hidden) window.cancelAnimationFrame(frame);
-      else draw();
+      if (document.hidden || motionPaused) pauseAmbient();
+      else resumeAmbient();
     });
   }
 })();
