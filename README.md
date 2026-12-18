@@ -8,8 +8,8 @@ Personal portfolio for Manula Fernando, an Associate AI Engineer based in Sri La
 
 - Responsive single-page portfolio with sections for background, experience, projects, skills, and contact.
 - Seven selected portfolio projects and two research works, including the completed 2026 final-year dissertation.
-- Prominent profile portrait and a custom MF SVG brand mark.
-- Animated hero illustration, ambient particle canvas, real project screenshots, and scroll reveal transitions.
+- Larger profile portrait, a custom MF SVG brand mark, and LinkedIn, GitHub, and ORCID shortcuts in the hero.
+- Local looping coding GIF, ambient particle canvas, real project screenshots, and scroll-triggered reveal transitions.
 - Pause-motion control, plus support for the operating system's reduced-motion preference.
 - Research highlight for the published TL-NBEATS paper on forecasting Sri Lankan tourist arrivals.
 - Reduced-motion support and mobile navigation.

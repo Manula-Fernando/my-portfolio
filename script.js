@@ -44,6 +44,7 @@
         }
       });
     }, { threshold: 0.12, rootMargin: '0px 0px -35px 0px' });
+    document.documentElement.classList.add('reveal-ready');
     revealItems.forEach((item) => observer.observe(item));
   }
 

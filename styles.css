@@ -223,3 +223,28 @@ body:before{background:radial-gradient(ellipse at 77% 12%,rgba(126,86,226,.24),t
 .second-research .research-content>p{font-size:14px;color:#bdc1cf;line-height:1.8}
 @media(max-width:680px){.vision-stage svg{height:92px}.focys-preview svg{height:100px}.research-visual-forecast{min-height:235px;padding:20px}.forecast-node{padding:10px 18px}.forecast-node strong{font-size:21px}.forecast-legend{font-size:5px;gap:9px}}
 @media(prefers-reduced-motion:reduce){.vision-state i,.focys-footer i,.forecast-glow,.forecast-curve{animation:none!important}.forecast-curve{stroke-dashoffset:0}}
+
+/* Put profile links up front and restore scroll reveals with a safe no-JS fallback. */
+html.reveal-ready .reveal:not(.is-visible){opacity:0;transform:translateY(24px)}
+.hero-social-links{display:flex;flex-wrap:wrap;align-items:center;gap:17px;margin-top:17px}
+.hero-social-link{display:inline-flex;align-items:center;gap:7px;color:#b8c0d1;font-size:12px;font-weight:700;transition:color .2s,transform .2s}
+.hero-social-link:hover{color:#fff;transform:translateY(-2px)}
+.hero-social-link svg{width:16px;height:16px;fill:currentColor}
+.hero-social-link.linkedin:hover{color:#79baf2}.hero-social-link.github:hover{color:#f3be7b}.hero-social-link.orcid:hover{color:#a6ce39}
+.hero-social-link.orcid svg circle{fill:#a6ce39}.hero-social-link.orcid svg text{fill:#fff;font:700 9px Arial,sans-serif}
+.hero-art{height:430px;grid-template-columns:minmax(0,1fr) clamp(196px,19vw,230px)}
+.profile-badge{height:312px;max-width:230px;border:1px solid rgba(183,166,255,.85);border-radius:112px 112px 20px 20px;box-shadow:0 0 0 7px rgba(155,140,255,.1),0 0 35px rgba(109,225,213,.16),0 24px 70px rgba(0,0,0,.55)}
+.profile-badge figcaption strong{font-size:12px}.profile-badge figcaption span{font-size:8px}
+.hero-code-gif{position:absolute;z-index:0;inset:2% -4% 3% -4%;display:block;width:108%;height:95%;object-fit:cover;opacity:.25;mix-blend-mode:screen;filter:saturate(1.18);border-radius:20px;mask-image:radial-gradient(ellipse at center,black 28%,transparent 82%);pointer-events:none;transition:opacity .3s}
+.motion-paused .hero-code-gif{opacity:0}
+@media(max-width:900px){.hero-art{height:405px;grid-template-columns:minmax(0,1fr) 190px}.profile-badge{height:275px;max-width:190px}}
+@media(max-width:680px){
+  .hero-social-links{gap:14px;margin-top:15px}.hero-social-link{font-size:11px}
+  .hero-art{height:308px;grid-template-columns:minmax(0,1fr) 158px}
+  .profile-badge{height:228px;max-width:158px;border-radius:82px 82px 16px 16px}
+  .profile-badge figcaption strong{font-size:9px}.profile-badge figcaption span{font-size:6.5px}
+  .hero-code-gif{inset:4% -3% 5%;width:106%;height:91%;opacity:.2}
+}
+@media(max-width:380px){.hero-art{grid-template-columns:minmax(0,1fr) 144px}.profile-badge{height:218px;max-width:144px}}
+@media(prefers-reduced-motion:reduce){.hero-code-gif{display:none}.hero-social-link{transition:none}}
+@media(prefers-reduced-motion:reduce){html.reveal-ready .reveal:not(.is-visible){opacity:1;transform:none}}
