@@ -1,18 +1,7 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" role="img" aria-labelledby="title">
-  <title id="title">MF monogram</title>
-  <defs>
-    <linearGradient id="tile" x1="8" y1="4" x2="70" y2="77" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#9d82ff"/>
-      <stop offset=".52" stop-color="#48b9e8"/>
-      <stop offset="1" stop-color="#62e6c9"/>
-    </linearGradient>
-    <linearGradient id="letters" x1="15" y1="19" x2="64" y2="62" gradientUnits="userSpaceOnUse">
-      <stop stop-color="#fff"/>
-      <stop offset="1" stop-color="#c6fff3"/>
-    </linearGradient>
-  </defs>
-  <rect x="3" y="3" width="74" height="74" rx="23" fill="#101521" stroke="url(#tile)" stroke-width="2.5"/>
-  <circle cx="40" cy="40" r="29" fill="none" stroke="url(#tile)" stroke-opacity=".23"/>
-  <path d="M17 56V25h7l10 14 10-14h5v31h-8V39l-7 9-7-9v17h-10Zm36 0V25h20v7H61v6h10v7H61v11h-8Z" fill="url(#letters)"/>
-  <circle cx="62" cy="58" r="3" fill="#62e6c9"/>
+  <title id="title">MF pixel monogram</title>
+  <rect x="4" y="4" width="68" height="68" fill="#080d25" stroke="#45f6ff" stroke-width="3"/>
+  <path d="M14 19h5v5h5v5h5v-5h5v-5h5v35h-5V34h-5v5h-5v-5h-5v20h-5zm33 0h23v5H52v8h15v5H52v17h-5z" fill="#f4f5ff"/>
+  <path d="M9 9h5v5H9zm52 52h5v5h-5z" fill="#ff36db"/>
+  <path d="M9 66h5v5H9zm52-57h5v5h-5z" fill="#45f6ff"/>
 </svg>
