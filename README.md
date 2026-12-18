@@ -8,11 +8,10 @@ Personal portfolio for Manula Fernando, an Associate AI Engineer based in Sri La
 
 - Responsive single-page portfolio with sections for background, experience, projects, skills, and contact.
 - Seven selected portfolio projects and two research works, including the completed 2026 final-year dissertation.
-- Pixel-art arcade theme with a prominent portrait, pixel MF mark, and LinkedIn, GitHub, and ORCID shortcuts in the hero.
-- The supplied coding-room GIF is a visible hero scene, alongside ambient particles and restored scroll-triggered reveals.
-- Pause-motion control, plus support for the operating system's reduced-motion preference.
+- Modern developer portfolio style with an MF logo, readable typography, a prominent portrait, and LinkedIn, GitHub, and ORCID links in the hero.
+- The supplied coding-room GIF is a visible hero scene, with a still-image fallback for reduced-motion preferences.
+- Ambient particles, scroll-triggered reveals, a pause-motion control, and mobile navigation.
 - Research highlight for the published TL-NBEATS paper on forecasting Sri Lankan tourist arrivals.
-- Reduced-motion support and mobile navigation.
 - CV download and links to GitHub, LinkedIn, and email.
 - Built with HTML, CSS, and vanilla JavaScript; no animation framework required.
 
@@ -33,5 +32,5 @@ The repository is published with GitHub Pages from the `main` branch. Changes pu
 ## Contact
 
 - Email: [wwmsfernando@gmail.com](mailto:wwmsfernando@gmail.com)
-- LinkedIn: [manula-fernando](https://www.linkedin.com/in/manula-fernando-483875283/)
+- LinkedIn: [manula-fernando](https://www.linkedin.com/in/manula-fernando/)
 - GitHub: [Manula-Fernando](https://github.com/Manula-Fernando)
